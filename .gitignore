@@ -1,0 +1,16 @@
+# Бэкапы, личные данные и тяжёлые заводские файлы
+backup_*/
+firmware/
+ops_diag/
+*.log
+*.txt
+!LICENSE
+*.pss
+*.db
+*.vcg
+*.bak
+*.tmp
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
